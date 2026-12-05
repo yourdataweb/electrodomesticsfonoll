@@ -1,10 +1,10 @@
 # Electrodomèstics Fonoll
 
-> Botiga de la llar a Rambla de Salvador Samà, 7, Vilanova i la Geltrú. Electrodomèstics Fonoll, amb atenció directa i telèfon de contacte.
+> Botiga de la llar a Rambla de Salvador Samà, 7, , Vilanova i la Geltrú. Electrodomèstics Fonoll, amb atenció directa i telèfon de contacte.
 
 Botiga de la llar · Vilanova i la Geltrú.
 
-Electrodomèstics Fonoll és botiga de la llar a Rambla de Salvador Samà, 7, a Vilanova i la Geltrú.
+Electrodomèstics Fonoll és botiga de la llar a Rambla de Salvador Samà, 7, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://electrodomesticsfonoll.vilanovailageltru.info/) — default
-- [Español](https://electrodomesticsfonoll.vilanovailageltru.info/es/)
-- [English](https://electrodomesticsfonoll.vilanovailageltru.info/en/)
+- [Català](https://electrodomestics-fonoll.vilanovailageltru.info/) — default
+- [Español](https://electrodomestics-fonoll.vilanovailageltru.info/es/)
+- [English](https://electrodomestics-fonoll.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://electrodomesticsfonoll.vilanovailageltru.info
-- Sitemap: https://electrodomesticsfonoll.vilanovailageltru.info/sitemap.xml
+- Home: https://electrodomestics-fonoll.vilanovailageltru.info
+- Sitemap: https://electrodomestics-fonoll.vilanovailageltru.info/sitemap.xml
